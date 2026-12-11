@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">नमस्ते ऐप</string>
+    <string name="hello_world">नमस्ते दुनिया!</string>
+    <string name="welcome_message">हमारी ऐप में आपका स्वागत है</string>
+    <string name="btn_click">अभिवादन बदलें</string>
+</resources>
